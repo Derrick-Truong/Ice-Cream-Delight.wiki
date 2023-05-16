@@ -45,7 +45,7 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | userId        | integer   | not null, indexed, foreign key |
-| restaurantsId | integer   | indexed, foreign key           |
+| restaurantsId | integer   | not null, foreign key          |
 
 * `userId` references `users` table
 * `restaurantsId` references `restaurant` table
