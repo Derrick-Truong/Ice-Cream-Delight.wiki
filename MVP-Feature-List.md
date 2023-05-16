@@ -26,10 +26,11 @@ FauxTwitterClone, a Twitter clone, is a website for users to share brief thought
 * Logged in users can favorite restaurants
 * Logged in users can remove their own favorites from restaurants
 * All users can see how many users have favorited a restaurant
+*Page that has all the restaurants you have favorited (starting from most recent favorited restaurant)
 
 
 
 ## 6. Bonus Features
 
-* Page that has all the restaurants you have favorited (starting from most recent favorited restaurant)
+* Google Maps API that shows the location of a particular restaurant listing
 * Users can search for key words to have a filtered feed based off the words inputted in the search bar
