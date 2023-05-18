@@ -35,15 +35,14 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to the home page.
       
-
 ## Reviews on Restaurants
 
 ### Create Reviews
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to post new reviews.
+  * When I'm on the `/`, `/restaurants/:id`  page:
+    * I can write and submit a new review.
+      * So that I can share my opinion on the experience I had at the establishment
 
 ### Viewing Yelp Reviews/Restaurants
 
@@ -65,8 +64,28 @@
       * So that I can fix any errors I make in my reviews
 
 ### Deleting Reviews
-
 * As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the reviews anywhere that reviews appears.
   * When I'm on the `/restaurants`, `/restaurants/:id`, or `/users/:id/reviews` pages:
     * I can click "Delete" to permanently delete a reviews I have posted.
-      
+
+## Restaurants
+
+### Create Restaurants
+
+* As a logged in user, I want to be able to post a new restaurant listing
+    * I can write and submit a new restaurant listing
+      * So that I can have my business gain exposure
+
+
+### Updating Restaurants
+
+* As a logged in user, I want to be able to edit aspects of restaurants(s) I own by clicking an Edit button associated with the restaurant anywhere that review appears.
+  * When I'm on the `/restaurants/:id`, or `/users/current` pages:
+    * I can click "Edit" to make permanent changes to restaurants I have posted.
+      * So that I can fix any errors I make in my restaurant listing
+
+### Deleting Restaurants
+
+* As a logged in user, I want to be able to delete my restaurant by clicking a Delete button associated with the reviews anywhere that the restaurant appears.
+  * When I'm on the `/restaurants/:id`, or `/users/current` pages:
+    * I can click "Delete" to permanently delete a restaurant listing I have posted.
