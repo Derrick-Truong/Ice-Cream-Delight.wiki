@@ -1,3 +1,7 @@
+
+![image](https://github.com/Derrick-Truong/Yelp/assets/111938093/6405157a-45f3-4073-8065-a8f482bf6605)
+
+
 # **Database Schema**
 
 ## `users`
@@ -11,7 +15,7 @@
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
 
-## `restaurant`
+## `restaurants`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -37,15 +41,19 @@
 | updated-at    | datetime  | not null              |
 
 * `userId` references `users` table
-* `restaurantId` references `restaurant` table
+* `restaurantId` references `restaurants` table
 
 ## `favorites`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| userId        | integer   | not null, indexed, foreign key |
+| userId        | integer   | not null, foreign key |
 | restaurantsId | integer   | not null, foreign key          |
+| created_at    | datetime  | not null                       |
+| updated-at    | datetime  | not null                       |
+
+
 
 * `userId` references `users` table
-* `restaurantsId` references `restaurant` table
+* `restaurantsId` references `restaurants` table
